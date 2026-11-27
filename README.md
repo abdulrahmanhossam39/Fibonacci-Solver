@@ -17,7 +17,7 @@ A simple and modern GUI application built with Python and Tkinter to calculate F
 
 1. Clone the repository:
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/abdulrahmanhossam39/Fibonacci-Solver.git
    ```
 
 2. Open the project folder.
